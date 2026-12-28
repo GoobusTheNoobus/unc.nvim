@@ -48,6 +48,10 @@ function M.setup()
 		fg = M.colors.fg,
 	})
 
+	vim.api.nvim_set_hl(0, "@function.call.lua", {
+		fg = M.colors.fg,
+	})
+
 	for group, opts in pairs(highlights) do
 		vim.api.nvim_set_hl(0, group, opts)
 	end
