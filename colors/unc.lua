@@ -28,6 +28,26 @@ function M.setup()
 		["@number"] = { fg = c.number },
 	}
 
+	vim.api.nvim_set_hl(0, "Identifier", {
+		fg = M.colors.fg,
+	})
+
+	vim.api.nvim_set_hl(0, "@variable", {
+		fg = M.colors.fg,
+	})
+
+	vim.api.nvim_set_hl(0, "@variable.builtin", {
+		fg = M.colors.fg,
+	})
+
+	vim.api.nvim_set_hl(0, "@constant", {
+		fg = M.colors.fg,
+	})
+
+	vim.api.nvim_set_hl(0, "@property", {
+		fg = M.colors.fg,
+	})
+
 	for group, opts in pairs(highlights) do
 		vim.api.nvim_set_hl(0, group, opts)
 	end
