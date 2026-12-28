@@ -20,6 +20,7 @@ void array_push(Array *arr, int value)
 
         if (new_data == NULL)
         {
+            printf("failed to reallocate buffer");
             return;
         }
 

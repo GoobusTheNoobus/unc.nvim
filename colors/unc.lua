@@ -41,6 +41,9 @@ function M.setup()
 		Operator = { fg = c.fg },
 		Function = { fg = c.fg },
 
+		WinBar = { fg = c.fg, bg = c.panel },
+		WinBarNC = { fg = c.fg, bg = c.panel },
+
 		NormalFloat = { fg = c.fg, bg = c.panel },
 		FloatBorder = { fg = c.fg, bg = c.panel },
 		WinSeparator = { fg = c.comment, bg = c.bg },
