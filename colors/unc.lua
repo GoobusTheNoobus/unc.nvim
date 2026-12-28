@@ -1,7 +1,7 @@
 local M = {}
 
 M.colors = {
-	bg = "#232323",
+	bg = "#171717",
 	fg = "#D4D4D4",
 	keyword = "#C586C0",
 	string = "#CE9178",
@@ -26,31 +26,12 @@ function M.setup()
 		["@string"] = { fg = c.string },
 		["@comment"] = { fg = c.comment },
 		["@number"] = { fg = c.number },
+		["@variable"] = { fg = c.fg },
+		["@function"] = { fg = c.fg },
+		["@function.call"] = { fg = c.fg },
+		["@function.method"] = { fg = c.fg },
+		["@function.method.call"] = { fg = c.fg },
 	}
-
-	vim.api.nvim_set_hl(0, "Identifier", {
-		fg = M.colors.fg,
-	})
-
-	vim.api.nvim_set_hl(0, "@variable", {
-		fg = M.colors.fg,
-	})
-
-	vim.api.nvim_set_hl(0, "@variable.builtin", {
-		fg = M.colors.fg,
-	})
-
-	vim.api.nvim_set_hl(0, "@constant", {
-		fg = M.colors.fg,
-	})
-
-	vim.api.nvim_set_hl(0, "@property", {
-		fg = M.colors.fg,
-	})
-
-	vim.api.nvim_set_hl(0, "@function.call.lua", {
-		fg = M.colors.fg,
-	})
 
 	for group, opts in pairs(highlights) do
 		vim.api.nvim_set_hl(0, group, opts)
