@@ -4,7 +4,7 @@ M.colors = {
 	bg = "#202020",
 	panel = "#1E1E1E",
 	fg = "#e9e8ec",
-	keyword = "#bd73cc",
+	keyword = "#d588e5",
 	typename = "#7a9f9f",
 	string = "#9fd28d",
 	string_dark = "#7a8377",
@@ -115,6 +115,7 @@ function M.setup()
 		},
 		["@comment"] = { fg = c.comment },
 		["@number"] = { fg = c.number },
+		["@character"] = { fg = c.string },
 
 		["@variable"] = { fg = c.fg },
 		["@variable.builtin"] = { fg = c.fg },

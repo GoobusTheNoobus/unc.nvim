@@ -27,7 +27,7 @@ void array_push(Array *arr, int value)
         arr->data = new_data;
         arr->capacity = new_capacity;
     }
-
+    'f';
     arr->data[arr->length++] = value;
 }
 
